@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZORA TECH | Asesoría y Ensamblaje Premium</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Philosopher:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Drafting Grid Overlay -->
+    <div class="technical-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">
+                <svg viewBox="0 0 100 100" class="brand-iso" width="55" height="55">
+                    <!-- Construction guidelines (faint) -->
+                    <circle cx="50" cy="50" r="45" stroke="rgba(0,0,0,0.1)" stroke-width="0.5" fill="none"/>
+                    <line x1="50" y1="0" x2="50" y2="100" stroke="rgba(0,0,0,0.1)" stroke-width="0.5"/>
+                    <line x1="0" y1="50" x2="100" y2="50" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="50" cy="50" r="3.5" fill="currentColor"/>
+                    <polygon points="15,15 28,15 46,50 33,50" fill="currentColor" />
+                    <polygon points="54,50 67,50 85,85 72,85" fill="currentColor" />
+                </svg>
+                <div class="brand-text">
+                    <span class="zora">ZORA</span>
+                    <span class="tech">TECH</span>
+                </div>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#filosofia">FILOSOFÍA</a></li>
+                <li><a href="#perfiles">PERFILES</a></li>
+                <li><a href="#catalogo">ARSENAL</a></li>
+                <li><a href="#proceso">PROCESO</a></li>
+                <li class="nav-cta-item"><a href="#agendar" class="nav-cta">AGENDAR ASESORÍA</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#agendar" class="btn-icon mobile-cta"><ion-icon name="calendar-outline"></ion-icon></a>
+                <a href="#" class="btn-icon mobile-menu-btn"><ion-icon name="menu-outline"></ion-icon></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="hero-content fade-up">
+            <div class="hero-badge">ARMADO PERSONALIZADO POR PIEZAS</div>
+            <h1 class="hero-title">DISEÑAMOS<br>SEGÚN LO<br>QUE HACES</h1>
+            <p class="hero-subtitle">Tu flujo de trabajo merece una configuración a medida. No vendemos solo piezas; construimos la herramienta definitiva para crear, trabajar y rendir mejor.</p>
+            <div class="hero-buttons">
+                <a href="#agendar" class="btn-primary">AGENDAR ASESORÍA EXPERTA</a>
+                <a href="#filosofia" class="btn-secondary">NUESTRO ENFOQUE</a>
+            </div>
+        </div>
+        
+        <div class="hero-visual fade-up delay-1">
+            <div class="architectural-box" id="hero-logo-container">
+                <div class="construction-lines"></div>
+                <svg viewBox="0 0 100 100" class="hero-brand-iso" id="hero-animated-logo">
+                    <!-- Construction guidelines (faint) -->
+                    <circle id="hl-bg-circle" cx="50" cy="50" r="45" stroke="rgba(255,255,255,0.15)" stroke-width="0.5" fill="none"/>
+                    <line id="hl-v-line" x1="50" y1="0" x2="50" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                    <line id="hl-h-line" x1="0" y1="50" x2="100" y2="50" stroke="var(--text-primary)" stroke-width="1.5"/>
+                    <circle id="hl-center-dot" cx="50" cy="50" r="3.5" fill="var(--text-primary)"/>
+                    <polygon id="hl-poly1" points="15,15 28,15 46,50 33,50" fill="var(--text-primary)" />
+                    <polygon id="hl-poly2" points="54,50 67,50 85,85 72,85" fill="var(--text-primary)" />
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Philosophy -->
+    <section class="philosophy alternate-bg" id="filosofia">
+        <div class="section-header fade-up">
+            <h2>TECNOLOGÍA CON IDENTIDAD</h2>
+            <p class="secondary-font">Creemos que cada máquina debe adaptarse a la persona, no al revés. No eliges una marca de un catálogo genérico; eliges calidad, rendimiento y un diseño pensado arquitectónicamente para tus necesidades.</p>
+        </div>
+    </section>
+
+    <!-- Profiles / Categories -->
+    <section class="products" id="perfiles">
+        <div class="section-header fade-up">
+            <h2>PERFILES DE RENDIMIENTO</h2>
+            <p class="secondary-font">Optimizamos la selección de componentes según la labor que vas a desarrollar. Descubre el enfoque para tu sector.</p>
+        </div>
+        
+        <!-- Categorías -->
+        <div class="profile-grid">
+            <div class="profile-card fade-up delay-1">
+                <div class="profile-icon"><ion-icon name="color-palette-outline"></ion-icon></div>
+                <h3>ILUSTRACIÓN Y DISEÑO</h3>
+                <p>Precisión de color y fluidez en software vectorial o de retoque. Un lienzo digital sin interrupciones.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> Intel Core i7-14700K / Ryzen 7 7700X</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4070 (12GB VRAM)</li>
+                        <li><span>RAM:</span> 32GB DDR5 6000MHz</li>
+                        <li><span>STRG:</span> 2TB NVMe M.2 Gen4</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="profile-card fade-up delay-2">
+                <div class="profile-icon"><ion-icon name="videocam-outline"></ion-icon></div>
+                <h3>EDICIÓN Y VIDEO</h3>
+                <p>Capacidad de procesamiento masivo para timelines pesados. Exportaciones rápidas y previsualización en tiempo real.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> Intel Core i9-14900K / Ryzen 9 7950X</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4080 SUPER / 4090</li>
+                        <li><span>RAM:</span> 64GB DDR5 6400MHz</li>
+                        <li><span>STRG:</span> 4TB M.2 Gen5 + 8TB NAS/HDD</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="profile-card fade-up delay-3">
+                <div class="profile-icon"><ion-icon name="cube-outline"></ion-icon></div>
+                <h3>MODELADO Y RENDER</h3>
+                <p>Potencia gráfica bruta y estabilidad térmica total para jornadas intensas de modelado 3D y renderizado.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> AMD Threadripper PRO / Ryzen 9</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4090 (24GB VRAM)</li>
+                        <li><span>RAM:</span> 128GB DDR5</li>
+                        <li><span>STRG:</span> 4TB NVMe M.2 Gen5</li>
+                        <li><span>COOL:</span> Custom Liquid Cooling</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profile-card fade-up delay-1">
+                <div class="profile-icon"><ion-icon name="code-slash-outline"></ion-icon></div>
+                <h3>PROGRAMACIÓN Y DESARROLLO</h3>
+                <p>Arquitecturas multi-núcleo y gestión óptima de RAM para compilación ágil y entornos virtualizados.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> AMD Ryzen 9 7950X3D / Intel i9</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4070 Ti SUPER (16GB)</li>
+                        <li><span>RAM:</span> 64GB DDR5</li>
+                        <li><span>STRG:</span> 2TB NVMe Gen5</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="profile-card fade-up delay-2">
+                <div class="profile-icon"><ion-icon name="business-outline"></ion-icon></div>
+                <h3>ARQUITECTURA E INGENIERÍA</h3>
+                <p>Certificación de componentes para uso fluido de software CAD, cálculos estructurales y planimetría.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> Intel Core i9-14900K</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4080 o RTX A4000</li>
+                        <li><span>RAM:</span> 64GB DDR5 (ECC opcional)</li>
+                        <li><span>STRG:</span> 2TB NVMe M.2 Gen4</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profile-card fade-up delay-3">
+                <div class="profile-icon"><ion-icon name="musical-notes-outline"></ion-icon></div>
+                <h3>MÚSICA Y PRODUCCIÓN</h3>
+                <p>Sistemas insonorizados y latencia ultra-baja. Estabilidad para cargar múltiples VSTs y librerías extensas.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> Intel Core i9 / AMD Ryzen 9</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4060 (Bajo consumo)</li>
+                        <li><span>RAM:</span> 64GB DDR5 (Para librerías VST)</li>
+                        <li><span>STRG:</span> 4TB NVMe Gen4</li>
+                        <li><span>CHASIS:</span> Paneles insonorizados Noctua</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profile-card fade-up delay-1">
+                <div class="profile-icon"><ion-icon name="game-controller-outline"></ion-icon></div>
+                <h3>GAMING Y STREAMING</h3>
+                <p>Máximo framerate y codificación paralela sin pérdidas. Una configuración robusta para creadores de contenido.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> AMD Ryzen 7 7800X3D</li>
+                        <li><span>GPU:</span> NVIDIA RTX 4080 SUPER</li>
+                        <li><span>RAM:</span> 32GB DDR5 6000MHz CL30</li>
+                        <li><span>STRG:</span> 2TB M.2 Gen4</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="profile-card fade-up delay-2">
+                <div class="profile-icon"><ion-icon name="briefcase-outline"></ion-icon></div>
+                <h3>CLASES, OFICINA Y PRODUCTIVIDAD</h3>
+                <p>Equipos elegantes, rápidos y fiables. Optimizados para la velocidad en ofimática y videollamadas nítidas.</p>
+                <button class="open-modal-btn">VER CONFIGURACIÓN PREMIUM</button>
+                <div class="profile-specs">
+                    <ul class="specs-list secondary-font">
+                        <li><span>CPU:</span> Intel Core i5 / AMD Ryzen 5</li>
+                        <li><span>GPU:</span> Integrada o NVIDIA RTX 4060</li>
+                        <li><span>RAM:</span> 32GB DDR5</li>
+                        <li><span>STRG:</span> 1TB NVMe Gen4</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARSENAL / CATALOGO -->
+    <section class="products alternate-bg" id="catalogo">
+        <div class="section-header fade-up">
+            <h2>ARSENAL TÉCNICO Y CATÁLOGO</h2>
+            <p class="secondary-font">Estos son los componentes premium seleccionados rigurosamente de nuestro catálogo. Identifica la pieza que te inspira y analicémosla en nuestra asesoría.</p>
+        </div>
+
+        <h3 class="catalog-subtitle fade-up">01. PERIFÉRICOS, MOUSE Y TECLADOS</h3>
+        <div class="catalog-grid">
+            <div class="blueprint-card fade-up delay-1">
+                <div class="bp-visual"><div class="vec-mouse"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">PERIFÉRICO DE AUTOR</span>
+                    <h3>EDICIÓN AERODINÁMICA</h3>
+                    <p class="secondary-font">Chasis ligero con precisión absoluta. Escultura ergonómica pensada para jornadas intensas.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+            <div class="blueprint-card fade-up delay-2">
+                <div class="bp-visual"><div class="vec-key"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">INTERFAZ TÁCTIL</span>
+                    <h3>ESCRITURA MECÁNICA</h3>
+                    <p class="secondary-font">Cuerpo de aluminio y switches seleccionados a mano. Cada tecla responde a tus intenciones creativas.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="catalog-subtitle fade-up" style="margin-top: 60px;">02. ACÚSTICA, SONIDO Y LIFESTYLE</h3>
+        <div class="catalog-grid">
+            <div class="blueprint-card fade-up delay-1">
+                <div class="bp-visual"><div class="vec-audio"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">EXPERIENCIA INMERSIVA</span>
+                    <h3>AURICULARES DE ESTUDIO</h3>
+                    <p class="secondary-font">Sonido hiper-fidelizado y materiales neutros que cancelan el ruido y potencian el enfoque productivo.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+            <div class="blueprint-card fade-up delay-2">
+                <div class="bp-visual"><div class="vec-speaker"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">AMBIENTACIÓN ACTIVA</span>
+                    <h3>MONITORES ACÚSTICOS</h3>
+                    <p class="secondary-font">Presencia elegante en el escritorio. Reproducción plana sin alterar las frecuencias originales.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <h3 class="catalog-subtitle fade-up" style="margin-top: 60px;">03. CONTROLES Y REPUESTOS GAMER</h3>
+        <div class="catalog-grid">
+            <div class="blueprint-card fade-up delay-1">
+                <div class="bp-visual"><div class="vec-gaming"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">PERSONALIZACIÓN FÍSICA</span>
+                    <h3>MANDOS MODIFICADOS</h3>
+                    <p class="secondary-font">Módulos stick y carcasas premium intercambiables para prolongar la vida útil de cada accesorio.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+            <div class="blueprint-card fade-up delay-2">
+                <div class="bp-visual"><div class="vec-cooling-pro"></div></div>
+                <div class="bp-info">
+                    <span class="bp-code">ESTABILIDAD TÉRMICA</span>
+                    <h3>DISIPADORES CUSTOM</h3>
+                    <p class="secondary-font">Elementos de refrigeración y repuestos críticos que garantizan operar en silencio y eficacia absoluta.</p>
+                    <div class="bp-footer">
+                        <a href="#agendar" class="btn-primary small">INCLUIR EN MI ARMADO</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Process -->
+    <section class="process" id="proceso">
+        <div class="section-header fade-up">
+            <h2>NUESTRO PROCESO</h2>
+            <p class="secondary-font">Un laboratorio de construcción guiado, pensado para entregarte el equipo definitivo con absoluto criterio técnico.</p>
+        </div>
+        
+        <div class="process-steps">
+            <div class="step fade-up delay-1">
+                <div class="step-number">01</div>
+                <h3>ASESORÍA EXPERTA</h3>
+                <p>Entendemos profundamente tu flujo de trabajo, el software que utilizas y tus objetivos creativos o profesionales.</p>
+            </div>
+            <div class="step fade-up delay-2">
+                <div class="step-number">02</div>
+                <h3>DISEÑO DE INGENIERÍA</h3>
+                <p>Seleccionamos la combinación exacta de arquitectura, refrigeración y potencia. Te presentamos una configuración transparente.</p>
+            </div>
+            <div class="step fade-up delay-3">
+                <div class="step-number">03</div>
+                <h3>ENSAMBLAJE PREMIUM</h3>
+                <p>Nuestro estudio se encarga del montaje con rigor clínico, asegurando una estética impecable y un flujo de aire óptimo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="contact-section alternate-bg" id="agendar">
+        <div class="contact-box fade-up">
+            <h2>TU MÁQUINA IDEAL EMPIEZA AQUÍ</h2>
+            <p>Selecciona tu horario en nuestra agenda digital o, si prefieres atención inmediata, escríbenos directamente a WhatsApp.</p>
+            
+            <!-- Formulario de Contacto -->
+            <form id="contact-form" class="custom-form">
+                <div class="form-group">
+                    <label for="name">NOMBRE</label>
+                    <input type="text" id="name" name="name" required placeholder="Ingresa tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="phone">NÚMERO DE TELÉFONO</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Tu número de teléfono">
+                </div>
+                <div class="form-group">
+                    <label for="email">CORREO ELECTRÓNICO</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@correo.com">
+                </div>
+                <!-- Div para mostrar si se envió o si ocurrió un error -->
+                <div id="form-status" class="form-status" style="display: none;"></div>
+                <button type="submit" class="btn-primary large-cta" id="submit-btn" style="width: 100%; border: none;">ENVIAR DATOS</button>
+            </form>
+            <p class="contact-disclaimer">Sin compromisos. Solo criterio técnico y diseño de autor.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="brand-footer">
+                <svg viewBox="0 0 100 100" width="40" height="40" style="margin-bottom:10px;">
+                    <line x1="0" y1="50" x2="100" y2="50" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="50" cy="50" r="3.5" fill="currentColor"/>
+                    <polygon points="15,15 28,15 46,50 33,50" fill="currentColor" />
+                    <polygon points="54,50 67,50 85,85 72,85" fill="currentColor" />
+                </svg>
+                <h3>ZORA TECH</h3>
+                <p class="secondary-font">Estudio de Creación de Máquinas Personalizadas</p>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Navegación</h4>
+                    <a href="#filosofia">Nuestra Filosofía</a>
+                    <a href="#perfiles">Perfiles Especializados</a>
+                    <a href="#catalogo">Arsenal Técnico</a>
+                    <a href="#proceso">Proceso de Armado</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Profile Modal Overlay -->
+    <div class="modal-overlay" id="profile-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close"><ion-icon name="close-outline"></ion-icon></button>
+            
+            <div class="modal-left">
+                <!-- Image Carousel -->
+                <div class="carousel-container">
+                    <img src="img/pc_build_1.png" class="carousel-img active" alt="Premium PC Build 1">
+                    <img src="img/pc_build_2.png" class="carousel-img" alt="Premium PC Build 2">
+                    <img src="img/pc_build_3.png" class="carousel-img" alt="Premium PC Build 3">
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn"><ion-icon name="chevron-back-outline"></ion-icon></button>
+                        <button class="carousel-btn next-btn"><ion-icon name="chevron-forward-outline"></ion-icon></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-right">
+                <div class="modal-content">
+                    <div class="modal-icon" id="modal-icon"></div>
+                    <h2 id="modal-title" class="modal-title">TITLE</h2>
+                    <p id="modal-desc" class="modal-desc">Description</p>
+                    <div id="modal-specs-container" class="modal-specs-container">
+                        <!-- Specs injected here -->
+                    </div>
+                    <div class="modal-cta">
+                        <a href="#agendar" class="btn-primary" id="modal-book-btn">AGENDAR ASESORÍA</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
